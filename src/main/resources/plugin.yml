@@ -1,0 +1,29 @@
+name: AxoAuction
+version: 1.0.0
+main: me.axoauction.AxoAuction
+api-version: '1.21.11'
+depend: [Vault]
+softdepend: [PlaceholderAPI]
+libraries:
+  - com.zaxxer:HikariCP:6.3.0
+  - org.xerial:sqlite-jdbc:3.49.1.0
+  - com.mysql:mysql-connector-j:9.2.0
+commands:
+  ah:
+    description: Open the Auction House
+    aliases: [auctionhouse]
+permissions:
+  axoauction.use: { default: true }
+  axoauction.sell: { default: true }
+  axoauction.admin:
+    default: op
+    children: { axoauction.reload: true }
+  axoauction.reload: { default: op }
+  axoauction.limit.3: { default: false }
+  axoauction.limit.5: { default: false }
+  axoauction.limit.10: { default: false }
+  axoauction.limit.15: { default: false }
+  axoauction.limit.25: { default: false }
+  axoauction.limit.unlimited: { default: false }
+  axoauction.bypass.tax: { default: false }
+  axoauction.bypass.cooldown: { default: false }

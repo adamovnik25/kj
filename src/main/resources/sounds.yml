@@ -1,0 +1,6 @@
+click: { sound: "ui.button.click", volume: 0.5, pitch: 1.2 }
+page: { sound: "item.book.page_turn", volume: 0.8, pitch: 1.0 }
+purchase: { sound: "entity.player.levelup", volume: 0.7, pitch: 1.4 }
+listing: { sound: "entity.experience_orb.pickup", volume: 0.8, pitch: 1.0 }
+sold: { sound: "block.note_block.pling", volume: 1.0, pitch: 1.6 }
+error: { sound: "entity.villager.no", volume: 0.7, pitch: 1.0 }

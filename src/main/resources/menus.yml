@@ -1,0 +1,133 @@
+# Titles and button names are shown in small caps automatically.
+browse:
+  title: "<dark_gray>Auction House"
+  listing-lore:
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<gray>Price: <green>{price}"
+    - "<gray>Price Each: <green>{unit}"
+    - "<gray>Seller: <yellow>{seller}"
+    - "<gray>Expires: <white>{time}"
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<aqua>Left Click <gray>to Purchase"
+    - "<aqua>Right Click <gray>to Inspect"
+    - "<aqua>Shift + Right Click <gray>to Favorite"
+    - "<yellow>{favorite}"
+  buttons:
+    previous: { slot: 45, material: ARROW, name: "<aqua>Previous Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    next: { slot: 53, material: ARROW, name: "<aqua>Next Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    sort: { slot: 46, material: HOPPER, name: "<aqua>Sort", lore: ["<gray>Current: <white>{sort}", "<gray>Left/right click to cycle"] }
+    categories: { slot: 47, material: CHEST, name: "<aqua>Categories", lore: ["<gray>Current: <white>{category}"] }
+    search: { slot: 48, material: OAK_SIGN, name: "<aqua>Search", lore: ["<gray>Current: <white>{query}", "<gray>Right click to clear"] }
+    refresh: { slot: 49, material: NETHER_STAR, name: "<aqua>Refresh", lore: ["<gray>Listings: <white>{count}"] }
+    listings: { slot: 50, material: ENDER_CHEST, name: "<aqua>My Listings", lore: [] }
+    expired: { slot: 51, material: BARREL, name: "<aqua>Expired Items", lore: [] }
+    history: { slot: 52, material: BOOK, name: "<aqua>History", lore: [] }
+admin:
+  title: "<dark_gray>Auction Admin"
+  listing-lore:
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<gray>Price: <green>{price}"
+    - "<gray>Price Each: <green>{unit}"
+    - "<gray>Seller: <yellow>{seller}"
+    - "<gray>Expires: <white>{time}"
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<aqua>Left Click <gray>to return to seller"
+    - "<red>Shift + Right Click to DELETE"
+    - "<aqua>Right Click <gray>to Inspect"
+  buttons:
+    previous: { slot: 45, material: ARROW, name: "<aqua>Previous Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    next: { slot: 53, material: ARROW, name: "<aqua>Next Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    refresh: { slot: 49, material: NETHER_STAR, name: "<aqua>Refresh", lore: ["<gray>Listings: <white>{count}"] }
+own:
+  title: "<dark_gray>My Listings"
+  listing-lore:
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<gray>Price: <green>{price}"
+    - "<gray>Price Each: <green>{unit}"
+    - "<gray>Seller: <yellow>{seller}"
+    - "<gray>Expires: <white>{time}"
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<aqua>Click <gray>to manage"
+  buttons:
+    previous: { slot: 45, material: ARROW, name: "<aqua>Previous Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    next: { slot: 53, material: ARROW, name: "<aqua>Next Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    back: { slot: 49, material: BARRIER, name: "<aqua>Back", lore: [] }
+    collect: { slot: 50, material: CHEST, name: "<aqua>Collect", lore: [] }
+expired:
+  title: "<dark_gray>Expired Items"
+  listing-lore:
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<gray>Price: <green>{price}"
+    - "<gray>Price Each: <green>{unit}"
+    - "<gray>Seller: <yellow>{seller}"
+    - "<gray>Expires: <white>{time}"
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<aqua>Left Click <gray>to collect"
+    - "<aqua>Right Click <gray>to relist"
+  buttons:
+    previous: { slot: 45, material: ARROW, name: "<aqua>Previous Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    next: { slot: 53, material: ARROW, name: "<aqua>Next Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    back: { slot: 49, material: BARRIER, name: "<aqua>Back", lore: [] }
+    collect: { slot: 50, material: CHEST, name: "<aqua>Collect", lore: [] }
+collect:
+  title: "<dark_gray>Collect"
+  entry-lore:
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<gray>{reason} <green>{value}"
+    - "<aqua>Click <gray>to collect"
+  buttons:
+    previous: { slot: 45, material: ARROW, name: "<aqua>Previous Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    next: { slot: 53, material: ARROW, name: "<aqua>Next Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    back: { slot: 49, material: BARRIER, name: "<aqua>Back", lore: [] }
+history:
+  title: "<dark_gray>History"
+  sold-lore:
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<gray>Sold to <yellow>{buyer}"
+    - "<gray>Received: <green>{price}"
+    - "<gray>Tax: <white>{tax}"
+    - "<gray>{date}"
+  bought-lore:
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<gray>Bought from <yellow>{seller}"
+    - "<gray>Paid: <green>{price}"
+    - "<gray>{date}"
+  buttons:
+    previous: { slot: 45, material: ARROW, name: "<aqua>Previous Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    next: { slot: 53, material: ARROW, name: "<aqua>Next Page", lore: ["<gray>Page <white>{page}<gray>/{pages}"] }
+    back: { slot: 49, material: BARRIER, name: "<aqua>Back", lore: [] }
+    stats: { slot: 50, material: EMERALD, name: "<aqua>Statistics", lore: ["<gray>Earned: <green>{earned}", "<gray>Spent: <green>{spent}", "<gray>Sales: <white>{sold}"] }
+confirm:
+  title: "<dark_gray>Confirm Purchase"
+  item-lore:
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+    - "<gray>Price: <green>{price}"
+    - "<gray>Price Each: <green>{unit}"
+    - "<gray>Seller: <yellow>{seller}"
+    - "<gray>Expires: <white>{time}"
+    - "<dark_gray>━━━━━━━━━━━━━━━━━━━━"
+  buttons:
+    confirm: { slot: 11, material: LIME_STAINED_GLASS, name: "<aqua>Confirm Purchase", lore: ["<gray>Price: <green>{price}", "<gray>Seller: <yellow>{seller}", "<gray>Balance: <green>{balance}", "<gray>After: <green>{after}"] }
+    cancel: { slot: 15, material: RED_STAINED_GLASS, name: "<aqua>Cancel Purchase", lore: ["<gray>Price: <green>{price}", "<gray>Seller: <yellow>{seller}", "<gray>Balance: <green>{balance}", "<gray>After: <green>{after}"] }
+sell:
+  title: "<dark_gray>Confirm Listing"
+  buttons:
+    confirm: { slot: 11, material: LIME_STAINED_GLASS, name: "<aqua>List Item", lore: ["<gray>Price: <green>{price}"] }
+    cancel: { slot: 15, material: RED_STAINED_GLASS, name: "<aqua>Cancel", lore: [] }
+    info: { slot: 22, material: PAPER, name: "<aqua>Listing Info", lore: ["<gray>Price: <green>{price}", "<gray>Fee: <white>{fee}", "<gray>Sales tax: <white>{tax}%", "<gray>Duration: <white>{hours}h", "<gray>Average each: <green>{average}", "<gray>Suggested: <green>{suggested}"] }
+manage:
+  title: "<dark_gray>Manage Listing"
+  buttons:
+    price: { slot: 11, material: NAME_TAG, name: "<aqua>Change Price", lore: [] }
+    remove: { slot: 15, material: HOPPER, name: "<aqua>Cancel Listing", lore: [] }
+    back: { slot: 22, material: BARRIER, name: "<aqua>Back", lore: [] }
+preview:
+  title: "<dark_gray>Contents"
+  buttons:
+    back: { slot: 49, material: BARRIER, name: "<aqua>Back", lore: [] }
+categories:
+  title: "<dark_gray>Categories"
+  buttons:
+    favorites: { slot: 18, material: NETHER_STAR, name: "<aqua>Favorites", lore: [] }
+    recent: { slot: 19, material: CLOCK, name: "<aqua>Recently Viewed", lore: [] }
+    back: { slot: 22, material: BARRIER, name: "<aqua>Back", lore: [] }

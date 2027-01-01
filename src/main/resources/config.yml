@@ -1,0 +1,25 @@
+currency-symbol: "$"
+blocked-gamemodes: [CREATIVE, SPECTATOR]
+listings:
+  duration-hours: 24
+  default-limit: 3
+  cooldown-seconds: 5
+  warning-minutes: 60
+price:
+  min: 1
+  max: 1000000000000
+fees:
+  listing-flat: 0
+  listing-percent: 0
+  sales-tax-percent: 5
+# Database changes need a restart. One Minecraft server per database.
+database:
+  type: sqlite   # sqlite or mysql
+  mysql:
+    host: localhost
+    port: 3306
+    database: axoauction
+    username: root
+    password: ""
+    ssl: false
+    pool-size: 5
